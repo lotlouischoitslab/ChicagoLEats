@@ -7073,6 +7073,22 @@
   },
   {
     "Index": 443,
+    "Restaurants": "2Twenty2 Tavern",
+    "Neighborhood": "Loop",
+    "Address": "222 S Wabash Ave, Chicago, IL 60604",
+    "Phone Number": "(312) 878-9994",
+    "Cuisine": "American",
+    "Nearest CTA L Stop [Train Station]": "Adams/Wabash [Van Buren St]",
+    "L Line [Train]": "Orange, Green, Purple, Pink, Brown [Metra, South Shore]",
+    "Meals": "Bar",
+    "Menu/Website": "https://www.2twenty2tavern.com/",
+    "Price $": 4.0,
+    "Ratings (/5)": 5.0,
+    "Comments by Louis Sungwoo Cho": "Amazing happy hour at 2Twenty2 Tavern! Great beer and cocktail options, a lively downtown atmosphere, and an even better opportunity to connect with transportation and ITS professionals. Special thanks to ITS Midwest for organizing such a fun event and bringing the transportation community together for networking, conversations, and a great evening! ",
+    "Instagram": "https://www.instagram.com/p/DhF4rLNIEc5/?img_index=1"
+  },
+  {
+    "Index": 444,
     "Restaurants": "Joy District",
     "Neighborhood": "River North",
     "Address": "112 W Hubbard St, Chicago, IL 60654",
@@ -7088,7 +7104,7 @@
     "Instagram": "https://www.instagram.com/p/Dc7VM3klc7x/?hl=en&img_index=1"
   },
   {
-    "Index": 444,
+    "Index": 445,
     "Restaurants": "Caffe Oliva",
     "Neighborhood": "River North",
     "Address": "550 E Grand Ave, Chicago, IL 60611",
@@ -7104,7 +7120,7 @@
     "Instagram": "https://www.instagram.com/p/DYscjNTlRFg/?img_index=1"
   },
   {
-    "Index": 445,
+    "Index": 446,
     "Restaurants": "The Berghoff and Adams Street Brewery",
     "Neighborhood": "Loop",
     "Address": " 17 W Adams St, Chicago, IL 60603",
@@ -7120,7 +7136,7 @@
     "Instagram": "https://www.instagram.com/p/DZEGiKWlaXs/?img_index=1"
   },
   {
-    "Index": 446,
+    "Index": 447,
     "Restaurants": "Three Dots and a Dash",
     "Neighborhood": "River North",
     "Address": "435 N Clark St, Chicago, IL 60654",
@@ -7136,7 +7152,7 @@
     "Instagram": "https://www.instagram.com/p/DeA1RapFcgE/?img_index=1"
   },
   {
-    "Index": 447,
+    "Index": 448,
     "Restaurants": "Arbella",
     "Neighborhood": "River North",
     "Address": "112 W Grand Ave, Chicago, IL 60654",
@@ -7152,7 +7168,7 @@
     "Instagram": "https://www.instagram.com/p/DeNgdlqOumX/"
   },
   {
-    "Index": 448,
+    "Index": 449,
     "Restaurants": "Inkwell",
     "Neighborhood": "West Loop",
     "Address": "1039 W Lake St, Chicago, IL 60607",
@@ -7168,7 +7184,7 @@
     "Instagram": "https://www.instagram.com/p/DeX2GzJRz_-/"
   },
   {
-    "Index": 449,
+    "Index": 450,
     "Restaurants": "O’Callaghan’s",
     "Neighborhood": "River North",
     "Address": "29 W Hubbard St, Chicago, IL 60654",
@@ -7184,7 +7200,7 @@
     "Instagram": "https://www.instagram.com/p/DhBMfLMBP-2/"
   },
   {
-    "Index": 450,
+    "Index": 451,
     "Restaurants": "Wild Goose Bar & Grill",
     "Neighborhood": "Lincoln Square",
     "Address": "4600 N Lincoln Ave, Chicago, IL 60625",
@@ -7200,7 +7216,7 @@
     "Instagram": "https://www.instagram.com/p/DYgR24kFcag/?img_index=1"
   },
   {
-    "Index": 451,
+    "Index": 452,
     "Restaurants": "Maria's Packaged Goods and Community Bar",
     "Neighborhood": "Bridgeport",
     "Address": "960 W 31st St, Chicago, IL 60608",
@@ -7216,7 +7232,7 @@
     "Instagram": "https://www.instagram.com/p/DZxg0ZdlR6g/?hl=en&img_index=1"
   },
   {
-    "Index": 452,
+    "Index": 453,
     "Restaurants": "The Junction",
     "Neighborhood": "West Loop",
     "Address": "222 S Riverside Plaza, Chicago, IL 60606",
@@ -7232,7 +7248,7 @@
     "Instagram": "https://www.instagram.com/p/DaOyxBjpAH3/?hl=en"
   },
   {
-    "Index": 453,
+    "Index": 454,
     "Restaurants": "Island Party Hut - Chicago",
     "Neighborhood": "Loop",
     "Address": "355 E Riverwalk, Chicago, IL 60601",
